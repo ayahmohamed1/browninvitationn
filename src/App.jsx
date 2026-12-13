@@ -61,7 +61,7 @@ function App() {
 
   return (
     <main className={`invitation ${opening ? 'is-opening' : ''} ${opened ? 'is-open' : ''}`}>
-      <section className="invite-page" aria-label="Wedding invitation">
+      <section className="invite-page" aria-label="دعوة زفاف علي وريم">
         <div className="invitation-card">
           <div className="card-line card-line-top" />
           <header className="ceremony-header">
@@ -153,7 +153,7 @@ function App() {
           style={{ '--unsealed-bg': `url("${unsealedUrl}")` }}
           type="button"
           onClick={openInvitation}
-          aria-label="Open wedding invitation"
+          aria-label="افتح دعوة علي وريم"
           disabled={opening}
         >
           <span className="flap flap-bottom">
@@ -170,7 +170,7 @@ function App() {
           </span>
           {!opening && (
             <span className="open-hint">
-              <span>Open Invitation</span>
+              <span>افتح الدعوة</span>
             </span>
           )}
         </button>
