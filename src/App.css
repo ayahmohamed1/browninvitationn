@@ -144,6 +144,15 @@
   margin-top: clamp(1px, .5vh, 5px);
 }
 
+.katb-ketab-title {
+  margin: 0 0 clamp(8px, 1.5vh, 14px);
+  font-family: 'Aref Ruqaa', 'Amiri', 'Traditional Arabic', Georgia, serif;
+  font-size: clamp(16px, 2.4vw, 22px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #776052;
+}
+
 .name-ring {
   width: clamp(28px, 4vw, 36px);
   height: clamp(25px, 3.8vw, 32px);
@@ -205,7 +214,7 @@
 
 .invitation.is-opening .verse-word,
 .invitation.is-open .verse-word {
-  animation: word-arrive .38s cubic-bezier(.22,.72,.28,1) var(--delay, 0ms) both;
+  animation: reveal-calm .38s cubic-bezier(.18,.72,.24,1) var(--delay, 0ms) both;
 }
 
 .reveal-item {
@@ -405,7 +414,7 @@
   opacity: 0;
   filter: none;
   transform: scale(.2) rotate(-20deg);
-  animation: ring-settle .9s cubic-bezier(.18,.75,.3,1.25) 24.4s forwards;
+  animation: ring-settle .9s cubic-bezier(.18,.75,.3,1.25) 26s forwards;
 }
 
 .envelope {
@@ -762,6 +771,11 @@
     font-size: clamp(32px, 9.5vw, 52px);
   }
 
+  .katb-ketab-title {
+    margin-bottom: 12px;
+    font-size: clamp(17px, 4.2vw, 21px);
+  }
+
   .name-ring {
     width: clamp(24px, 6vw, 32px);
     height: clamp(22px, 5.5vw, 30px);
@@ -890,6 +904,7 @@
 
   .letters-mark,
   .verse-word,
+  .katb-ketab-title,
   .couple-name,
   .name-ring,
   .name-ring img,

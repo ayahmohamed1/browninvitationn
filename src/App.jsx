@@ -3,8 +3,8 @@ import './App.css'
 import { createUnsealedEnvelopeTexture } from './envelopeTextures'
 
 const invitation = {
-  nameOne: 'علي',
-  nameTwo: 'ريم',
+  nameOne: 'علي سليمان',
+  nameTwo: 'ريم عابد',
   bismillah: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
   verse:
     '﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾',
@@ -103,17 +103,20 @@ function App() {
             ))}
           </div>
           <section className="names-section" dir="rtl">
+            <h2 className="katb-ketab-title reveal-item" style={{ '--delay': '22900ms' }}>
+              كتب كتاب
+            </h2>
             <div className="couple-names" dir="rtl">
-              <h1 className="couple-name name-one reveal-item" style={{ '--delay': '23000ms' }}>{invitation.nameOne}</h1>
+              <h1 className="couple-name name-one reveal-item" style={{ '--delay': '24500ms' }}>{invitation.nameOne}</h1>
               <span className="name-ring">
                 <img src="/ring.png" alt="دبلتا زواج" />
               </span>
-              <h1 className="couple-name name-two reveal-item" style={{ '--delay': '25400ms' }}>{invitation.nameTwo}</h1>
+              <h1 className="couple-name name-two reveal-item" style={{ '--delay': '27000ms' }}>{invitation.nameTwo}</h1>
             </div>
-            <p className="decree reveal-item" style={{ '--delay': '26800ms' }}>{invitation.decree}</p>
+            <p className="decree reveal-item" style={{ '--delay': '28500ms' }}>{invitation.decree}</p>
           </section>
           <div className="event-details" dir="rtl">
-            <div className="event-detail reveal-item" style={{ '--delay': '28200ms' }}>
+            <div className="event-detail reveal-item" style={{ '--delay': '30000ms' }}>
               <span className="event-sticker location-sticker" aria-hidden="true">
                 <svg viewBox="0 0 64 64">
                   <path d="M32 5C20.4 5 11 14.4 11 26c0 15.5 21 33 21 33s21-17.5 21-33C53 14.4 43.6 5 32 5Z" />
@@ -123,7 +126,7 @@ function App() {
               <p className="venue">{invitation.venue}</p>
               <p className="location">{invitation.location}</p>
             </div>
-            <div className="event-detail reveal-item" style={{ '--delay': '29150ms' }}>
+            <div className="event-detail reveal-item" style={{ '--delay': '30950ms' }}>
               <span className="event-sticker clock-sticker" aria-hidden="true">
                 <svg viewBox="0 0 64 64">
                   <circle cx="32" cy="32" r="24" />
@@ -143,7 +146,7 @@ function App() {
               </span>
               <p className="time">{invitation.time}</p>
             </div>
-            <div className="event-detail reveal-item" style={{ '--delay': '30100ms' }}>
+            <div className="event-detail reveal-item" style={{ '--delay': '31900ms' }}>
               <span className="event-sticker calendar-sticker" aria-hidden="true">
                 <svg viewBox="0 0 64 64">
                   <rect x="9" y="13" width="46" height="42" rx="4" />
