@@ -8,10 +8,10 @@ const invitation = {
   bismillah: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
   verse:
     '﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾',
-  decree: 'وبمشِيئة الله تعالي',
-  day: 'يوم السبت',
+  decree: 'وذلك بمشيئة الله تعالى',
+  day: 'السبت',
   date: '16/1/2027',
-  time: '1 مساءً',
+  time: '1:00pm',
   venue: 'مسجد الشرطة',
   location: 'بالتجمع الخامس',
 }
@@ -68,15 +68,15 @@ function App() {
             <img className={`letters-mark ${opening || opened ? 'is-visible' : ''}`} src="/letters.png" alt="" />
           </header>
           <div className="quran-section" dir="rtl">
-            <p className="bismillah reveal-item" style={{ '--delay': '4500ms' }}>{invitation.bismillah}</p>
+            <p className="bismillah reveal-item" style={{ '--delay': '4700ms' }}>{invitation.bismillah}</p>
             {[
               '﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ',
               'أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً',
               'إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾',
             ].map((line, index) => (
               <p
-                className={`quran-line reveal-item ${index === 1 ? 'quran-line-combined' : ''}`}
-                style={{ '--delay': `${5000 + index * 850}ms` }}
+                className="quran-line reveal-item"
+                style={{ '--delay': `${6200 + index * 2800}ms` }}
                 key={line}
               >
                 {line}
@@ -85,29 +85,26 @@ function App() {
           </div>
           <section className="names-section" dir="rtl">
             <div className="couple-names" dir="rtl">
-              <h1 className="couple-name name-one reveal-item" style={{ '--delay': '9000ms' }}>{invitation.nameOne}</h1>
-              <span className="name-ring" aria-label="دبلة الخطوبة">
-                <svg viewBox="0 0 64 64" aria-hidden="true">
-                  <circle cx="23" cy="33" r="12" />
-                  <circle cx="41" cy="31" r="12" />
-                </svg>
+              <h1 className="couple-name name-one reveal-item" style={{ '--delay': '14300ms' }}>{invitation.nameOne}</h1>
+              <span className="name-ring">
+                <img src="/ring.png" alt="دبلتا زواج" />
               </span>
-              <h1 className="couple-name name-two reveal-item" style={{ '--delay': '9800ms' }}>{invitation.nameTwo}</h1>
+              <h1 className="couple-name name-two reveal-item" style={{ '--delay': '16800ms' }}>{invitation.nameTwo}</h1>
             </div>
-            <p className="decree reveal-item" style={{ '--delay': '10200ms' }}>{invitation.decree}</p>
+            <p className="decree reveal-item" style={{ '--delay': '18200ms' }}>{invitation.decree}</p>
           </section>
           <div className="event-details" dir="rtl">
-            <div className="event-detail">
+            <div className="event-detail reveal-item" style={{ '--delay': '19400ms' }}>
               <span className="event-sticker location-sticker" aria-hidden="true">
                 <svg viewBox="0 0 64 64">
                   <path d="M32 5C20.4 5 11 14.4 11 26c0 15.5 21 33 21 33s21-17.5 21-33C53 14.4 43.6 5 32 5Z" />
                   <circle cx="32" cy="26" r="8" />
                 </svg>
               </span>
-              <p className="venue reveal-item" style={{ '--delay': '10700ms' }}>{invitation.venue}</p>
-              <p className="location reveal-item" style={{ '--delay': '11200ms' }}>{invitation.location}</p>
+              <p className="venue">{invitation.venue}</p>
+              <p className="location">{invitation.location}</p>
             </div>
-            <div className="event-detail">
+            <div className="event-detail reveal-item" style={{ '--delay': '20350ms' }}>
               <span className="event-sticker clock-sticker" aria-hidden="true">
                 <svg viewBox="0 0 64 64">
                   <circle cx="32" cy="32" r="24" />
@@ -125,9 +122,9 @@ function App() {
                   ))}
                 </svg>
               </span>
-              <p className="time reveal-item" style={{ '--delay': '11000ms' }}>{invitation.time}</p>
+              <p className="time">{invitation.time}</p>
             </div>
-            <div className="event-detail">
+            <div className="event-detail reveal-item" style={{ '--delay': '21300ms' }}>
               <span className="event-sticker calendar-sticker" aria-hidden="true">
                 <svg viewBox="0 0 64 64">
                   <rect x="9" y="13" width="46" height="42" rx="4" />
@@ -139,8 +136,8 @@ function App() {
                   )}
                 </svg>
               </span>
-              <p className="day reveal-item" style={{ '--delay': '10900ms' }}>{invitation.day}</p>
-              <p className="date reveal-item" style={{ '--delay': '11400ms' }}>{invitation.date}</p>
+              <p className="day">{invitation.day}</p>
+              <p className="date">{invitation.date}</p>
             </div>
           </div>
           <div className="card-line card-line-bottom" />
